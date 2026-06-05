@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Profile Card Slider</title>
+</head>
+
+<body>
+
+    <div class="container">
+        <button class="previous-btn" onclick="previousData()"><i class="fa-solid fa-arrow-left"></i></button>
+
+        <div class="card">
+            <img src="" alt="Profile Picture" id="image">
+            <h2 id="name"></h2>
+            <p class="role" id="role"></p>
+            <p class="description" id="description"></p>
+            <div>
+                <div class="social-icons">
+                    <a href="javascript:void(0)" class="icon-btn facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="javascript:void(0)" class="icon-btn twitter"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="javascript:void(0)" class="icon-btn linkedin"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="javascript:void(0)" class="icon-btn github"><i class="fa-brands fa-github"></i></a>
+                </div>
+                <button class="connect-btn">Connect</button>
+            </div>
+        </div>
+
+        <button class="next-btn" onclick="nextData()"><i class="fa-solid fa-arrow-right"></i></button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
